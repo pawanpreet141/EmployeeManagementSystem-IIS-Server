@@ -1,5 +1,4 @@
-﻿
-using Employees.UI.Models.Sales;
+﻿using Employees.UI.Models.Sales;
 using System.Net.Http.Json;
 using System.Text.Json;
 
