@@ -86,8 +86,6 @@ namespace Employee.BusinessLogic
                     port,
                     SecureSocketOptions.StartTls);
 
-
-
                 _logger.LogInformation(
                     "SMTP connection successful.");
 
@@ -140,6 +138,10 @@ namespace Employee.BusinessLogic
                 }
             }
         }
+
     }
 }
+
+
+
 
